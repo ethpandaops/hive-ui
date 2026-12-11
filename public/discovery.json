@@ -14,31 +14,17 @@
     ]
   },
   {
-    "name": "bogota",
-    "address": "https://hive.ethpandaops.io/bogota/",
+    "name": "hegota",
+    "address": "https://hive.ethpandaops.io/hegota/",
     "github_workflows": [
-      "https://github.com/ethpandaops/hive-tests/actions/workflows/hive-bogota.yaml"
+      "https://github.com/ethpandaops/hive-tests/actions/workflows/hive-hegota.yaml"
     ]
   },
   {
-    "name": "bogota-quick",
-    "address": "https://hive.ethpandaops.io/bogota-quick/",
+    "name": "hegota-quick",
+    "address": "https://hive.ethpandaops.io/hegota-quick/",
     "github_workflows": [
-      "https://github.com/ethpandaops/hive-tests/actions/workflows/hive-bogota-quick.yaml"
-    ]
-  },
-  {
-    "name": "heze",
-    "address": "https://hive.ethpandaops.io/heze/",
-    "github_workflows": [
-      "https://github.com/ethpandaops/hive-tests/actions/workflows/hive-heze.yaml"
-    ]
-  },
-  {
-    "name": "heze-quick",
-    "address": "https://hive.ethpandaops.io/heze-quick/",
-    "github_workflows": [
-      "https://github.com/ethpandaops/hive-tests/actions/workflows/hive-heze-quick.yaml"
+      "https://github.com/ethpandaops/hive-tests/actions/workflows/hive-hegota-quick.yaml"
     ]
   }
 ]
