@@ -14,6 +14,13 @@
     ]
   },
   {
+    "name": "heze",
+    "address": "https://hive.ethpandaops.io/heze/",
+    "github_workflows": [
+      "https://github.com/ethpandaops/hive-tests/actions/workflows/hive-heze.yaml"
+    ]
+  },
+  {
     "name": "hegota",
     "address": "https://hive.ethpandaops.io/hegota/",
     "github_workflows": [
